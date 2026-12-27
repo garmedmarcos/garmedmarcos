@@ -101,6 +101,6 @@ career.
 
 # Connect With Me
 
-- **GitHub:** [garmedmarcos]([https://github.com/garmedmarcos])
-- **LinkedIn:** [Marcos García Medina](https://www.linkedin.com/in/marcos-garc%C3%ADa-medina-ab8611223?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
 - **Email:** [garmedmarcos@gmail.com](mailto:garmedmarcos@gmail.com)
+- **LinkedIn:** [Marcos García Medina](https://www.linkedin.com/in/marcos-garc%C3%ADa-medina-ab8611223?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
+- **GitHub:** [garmedmarcos](https://github.com/garmedmarcos)
