@@ -101,6 +101,6 @@ career.
 
 # Connect With Me
 
-```{=html}
-<!-- Add your professional links here, for example LinkedIn or email. -->
-```
+- **GitHub:** [mgarmed03](https://github.com/mgarmed03)
+- **LinkedIn:** [Marcos García Medina](https://www.linkedin.com/in/marcos-garc%C3%ADa-medina-ab8611223/)
+- **Email:** [garmedmarcos@gmail.com](mailto:garmedmarcos@gmail.com)
