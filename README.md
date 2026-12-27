@@ -81,7 +81,7 @@ career.
     Applications Development (DAM) studies.
 -   Source code is not publicly available.
 
-## My Habits --- Kotlin-Based Mobile Application
+## "My Habits", A Kotlin-Based Mobile Application
 
 -   Developed an Android application using Kotlin.
 -   Allows users to create personalized habit routines.
@@ -101,6 +101,6 @@ career.
 
 # Connect With Me
 
-- **GitHub:** [mgarmed03](https://github.com/mgarmed03)
-- **LinkedIn:** [Marcos García Medina](https://www.linkedin.com/in/marcos-garc%C3%ADa-medina-ab8611223/)
+- **GitHub:** [garmedmarcos]([https://github.com/garmedmarcos])
+- **LinkedIn:** [Marcos García Medina](https://www.linkedin.com/in/marcos-garc%C3%ADa-medina-ab8611223?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
 - **Email:** [garmedmarcos@gmail.com](mailto:garmedmarcos@gmail.com)
